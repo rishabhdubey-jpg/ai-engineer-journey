@@ -1,4 +1,4 @@
-My daily learning log on the road to becoming an AI engineer.
+# AI Engineer Journey - Branch
 
 ## Structure
 - 'notes/': one file per day (YYYY-MM-DD.md)
