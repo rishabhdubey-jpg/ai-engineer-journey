@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-# AI Engineer Journey - Main
-=======
-# AI Engineer Journey - Branch
->>>>>>> conflict-test
+# AI Engineer Journey
 
 ## Structure
 - 'notes/': one file per day (YYYY-MM-DD.md)
